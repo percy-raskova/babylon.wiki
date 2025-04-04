@@ -1,4 +1,4 @@
-# TODO List: Knowledge Onboarding for Project-Specific Context in Devin
+# Knowledge Onboarding for Project-Specific Context in Devin
 
 ## Core Architecture Documentation
 
@@ -62,4 +62,85 @@
 - [ ] Create checklist for evaluating Knowledge entry completeness
 - [ ] Establish regular documentation refresh schedule
 
-This TODO list focuses on creating the necessary Knowledge entries and documentation templates to effectively onboard Devin with project-specific context, following the documentation best practices discussed in our conversation.
+# TODO List: Interactive Planning Prompts for Devin
+
+## Core RAG System Implementation Prompts
+
+- [ ] Create interactive planning prompt for Pre-embeddings system implementation
+- [ ] Create interactive planning prompt for Context Window Management system
+- [ ] Create interactive planning prompt for Priority Queuing system
+- [ ] Create interactive planning prompt for Batch Operations for object lifecycle management
+- [ ] Create interactive planning prompt for Embedding model switching functionality
+
+## System Integration Planning Prompts
+
+- [ ] Create interactive planning prompt for PostgreSQL integration with proper schema design
+- [ ] Create interactive planning prompt for ChromaDB optimization with DuckDB+Parquet backend
+- [ ] Create interactive planning prompt for SQLAlchemy ORM integration
+- [ ] Create interactive planning prompt for OpenAI API integration enhancements
+- [ ] Create interactive planning prompt for metrics database connection pooling
+
+## Game Mechanics Planning Prompts
+
+- [ ] Create interactive planning prompt for Marxist economic model implementation
+- [ ] Create interactive planning prompt for contradiction analysis system
+- [ ] Create interactive planning prompt for dialectical progression simulation
+- [ ] Create interactive planning prompt for event generation system
+- [ ] Create interactive planning prompt for socio-political simulation components
+
+## UI Development Planning Prompts
+
+- [ ] Create interactive planning prompt for command input system
+- [ ] Create interactive planning prompt for display framework implementation
+- [ ] Create interactive planning prompt for data visualization components
+- [ ] Create interactive planning prompt for constructivist/brutalist styling implementation
+- [ ] Create interactive planning prompt for typography system implementation
+
+## Testing Infrastructure Planning Prompts
+
+- [ ] Create interactive planning prompt for TDD implementation strategy
+- [ ] Create interactive planning prompt for unit testing framework
+- [ ] Create interactive planning prompt for integration test suite
+- [ ] Create interactive planning prompt for stress testing scenarios
+- [ ] Create interactive planning prompt for performance benchmarking system
+
+## Error Handling & Logging Planning Prompts
+
+- [ ] Create interactive planning prompt for structured logging implementation
+- [ ] Create interactive planning prompt for error code management system
+- [ ] Create interactive planning prompt for exception handling framework
+- [ ] Create interactive planning prompt for logging correlation IDs implementation
+- [ ] Create interactive planning prompt for metrics alert threshold system
+
+## Prompt Structure Templates
+
+- [ ] Create generic interactive planning prompt template with:
+  - [ ] Context section structure
+  - [ ] Technical requirements section format
+  - [ ] Existing code reference section format
+  - [ ] Integration points section format
+  - [ ] Expected outcome section format
+  - [ ] Milestone definition structure
+
+- [ ] Create customized planning prompt templates for:
+  - [ ] Feature implementation planning
+  - [ ] Bug fix approach planning
+  - [ ] Performance optimization planning
+  - [ ] Architecture refactoring planning
+  - [ ] Data model implementation planning
+
+## Planning Documentation
+
+- [ ] Document best practices for interactive planning with Devin
+- [ ] Create examples of successful interactive planning sessions for key features
+- [ ] Document planning strategies for complex technical challenges
+- [ ] Create checklist for evaluating planning prompt effectiveness
+- [ ] Develop guide for iterative planning with Devin
+
+## Planning Session Workflows
+
+- [ ] Define process for documenting planning session outputs
+- [ ] Create workflow for incorporating planning outcomes into task management
+- [ ] Develop strategy for breaking down complex plans into actionable tasks
+- [ ] Create template for turning planning outcomes into technical specifications
+- [ ] Define process for validating planning outcomes against requirements
